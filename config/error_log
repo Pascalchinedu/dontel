@@ -1,0 +1,10 @@
+[08-Aug-2025 10:27:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/nntpvzns/public_html/config/conn.php:9
+Stack trace:
+#0 /home/nntpvzns/public_html/config/conn.php(9): mysqli->__construct('localhost', 'root', '', 'dontel')
+#1 {main}
+  thrown in /home/nntpvzns/public_html/config/conn.php on line 9
+[08-Aug-2025 10:27:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/nntpvzns/public_html/config/conn.php:9
+Stack trace:
+#0 /home/nntpvzns/public_html/config/conn.php(9): mysqli->__construct('localhost', 'root', '', 'dontel')
+#1 {main}
+  thrown in /home/nntpvzns/public_html/config/conn.php on line 9
